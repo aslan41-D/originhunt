@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "originhunt"
+version = "0.1.0"
+description = "Multi-source Cloudflare origin IP discovery with active verification."
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31",
+    "dnspython>=2.4",
+    "mmh3>=4.0",
+    "cryptography>=41.0",
+]
+
+[project.scripts]
+originhunt = "originhunt.cli:main"
