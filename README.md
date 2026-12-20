@@ -28,7 +28,7 @@ Requirements:
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/originhunt.git
+git clone https://github.com/aslan41-D/originhunt.git
 cd originhunt
 ```
 
